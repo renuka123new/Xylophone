@@ -7,6 +7,15 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		B6087A762F7E98E400D8D2E6 /* A.wav in Resources */ = {isa = PBXBuildFile; fileRef = B6087A752F7E98E400D8D2E6 /* A.wav */; };
+		B6087A782F7E98F800D8D2E6 /* B.wav in Resources */ = {isa = PBXBuildFile; fileRef = B6087A772F7E98F800D8D2E6 /* B.wav */; };
+		B6087A7A2F7E990100D8D2E6 /* C.wav in Resources */ = {isa = PBXBuildFile; fileRef = B6087A792F7E990100D8D2E6 /* C.wav */; };
+		B6087A7C2F7E990900D8D2E6 /* D.wav in Resources */ = {isa = PBXBuildFile; fileRef = B6087A7B2F7E990900D8D2E6 /* D.wav */; };
+		B6087A7E2F7E991000D8D2E6 /* E.wav in Resources */ = {isa = PBXBuildFile; fileRef = B6087A7D2F7E990F00D8D2E6 /* E.wav */; };
+		B6087A802F7E991800D8D2E6 /* F.wav in Resources */ = {isa = PBXBuildFile; fileRef = B6087A7F2F7E991800D8D2E6 /* F.wav */; };
+		B6087A822F7E991D00D8D2E6 /* G.wav in Resources */ = {isa = PBXBuildFile; fileRef = B6087A812F7E991D00D8D2E6 /* G.wav */; };
+		B6087A872F7E99FE00D8D2E6 /* XylophoneViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6087A862F7E99FE00D8D2E6 /* XylophoneViewModel.swift */; };
+		B6087A892F7E9A1300D8D2E6 /* Note.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6087A882F7E9A1300D8D2E6 /* Note.swift */; };
 		B63155B62F756BC9001C113C /* XylophoneApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B63155B52F756BC9001C113C /* XylophoneApp.swift */; };
 		B63155B82F756BC9001C113C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B63155B72F756BC9001C113C /* ContentView.swift */; };
 		B63155BA2F756BD3001C113C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B63155B92F756BD3001C113C /* Assets.xcassets */; };
@@ -34,6 +43,15 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		B6087A752F7E98E400D8D2E6 /* A.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = A.wav; sourceTree = "<group>"; };
+		B6087A772F7E98F800D8D2E6 /* B.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = B.wav; sourceTree = "<group>"; };
+		B6087A792F7E990100D8D2E6 /* C.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = C.wav; sourceTree = "<group>"; };
+		B6087A7B2F7E990900D8D2E6 /* D.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = D.wav; sourceTree = "<group>"; };
+		B6087A7D2F7E990F00D8D2E6 /* E.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = E.wav; sourceTree = "<group>"; };
+		B6087A7F2F7E991800D8D2E6 /* F.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = F.wav; sourceTree = "<group>"; };
+		B6087A812F7E991D00D8D2E6 /* G.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = G.wav; sourceTree = "<group>"; };
+		B6087A862F7E99FE00D8D2E6 /* XylophoneViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XylophoneViewModel.swift; sourceTree = "<group>"; };
+		B6087A882F7E9A1300D8D2E6 /* Note.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Note.swift; sourceTree = "<group>"; };
 		B63155B22F756BC9001C113C /* Xylophone.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Xylophone.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B63155B52F756BC9001C113C /* XylophoneApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XylophoneApp.swift; sourceTree = "<group>"; };
 		B63155B72F756BC9001C113C /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -72,6 +90,44 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		B6087A622F7D42E400D8D2E6 /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				B6087A752F7E98E400D8D2E6 /* A.wav */,
+				B6087A772F7E98F800D8D2E6 /* B.wav */,
+				B6087A792F7E990100D8D2E6 /* C.wav */,
+				B6087A7B2F7E990900D8D2E6 /* D.wav */,
+				B6087A7D2F7E990F00D8D2E6 /* E.wav */,
+				B6087A7F2F7E991800D8D2E6 /* F.wav */,
+				B6087A812F7E991D00D8D2E6 /* G.wav */,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+		B6087A832F7E99AF00D8D2E6 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				B6087A882F7E9A1300D8D2E6 /* Note.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		B6087A842F7E99C200D8D2E6 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				B6087A862F7E99FE00D8D2E6 /* XylophoneViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		B6087A852F7E99CF00D8D2E6 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				B63155B72F756BC9001C113C /* ContentView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
 		B63155A92F756BC9001C113C = {
 			isa = PBXGroup;
 			children = (
@@ -95,8 +151,11 @@
 		B63155B42F756BC9001C113C /* Xylophone */ = {
 			isa = PBXGroup;
 			children = (
+				B6087A852F7E99CF00D8D2E6 /* View */,
+				B6087A842F7E99C200D8D2E6 /* ViewModel */,
+				B6087A832F7E99AF00D8D2E6 /* Model */,
+				B6087A622F7D42E400D8D2E6 /* Sounds */,
 				B63155B52F756BC9001C113C /* XylophoneApp.swift */,
-				B63155B72F756BC9001C113C /* ContentView.swift */,
 				B63155B92F756BD3001C113C /* Assets.xcassets */,
 				B63155BB2F756BD3001C113C /* Xylophone.entitlements */,
 				B63155BC2F756BD3001C113C /* Preview Content */,
@@ -233,8 +292,15 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B6087A822F7E991D00D8D2E6 /* G.wav in Resources */,
+				B6087A762F7E98E400D8D2E6 /* A.wav in Resources */,
 				B63155BE2F756BD3001C113C /* Preview Assets.xcassets in Resources */,
 				B63155BA2F756BD3001C113C /* Assets.xcassets in Resources */,
+				B6087A7C2F7E990900D8D2E6 /* D.wav in Resources */,
+				B6087A782F7E98F800D8D2E6 /* B.wav in Resources */,
+				B6087A7E2F7E991000D8D2E6 /* E.wav in Resources */,
+				B6087A7A2F7E990100D8D2E6 /* C.wav in Resources */,
+				B6087A802F7E991800D8D2E6 /* F.wav in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -260,7 +326,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				B63155B82F756BC9001C113C /* ContentView.swift in Sources */,
+				B6087A872F7E99FE00D8D2E6 /* XylophoneViewModel.swift in Sources */,
 				B63155B62F756BC9001C113C /* XylophoneApp.swift in Sources */,
+				B6087A892F7E9A1300D8D2E6 /* Note.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
